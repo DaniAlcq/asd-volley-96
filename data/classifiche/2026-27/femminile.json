@@ -38,18 +38,18 @@
     },
     {
       "posizione": 5,
-      "nome": "GOLDEN VOLLEY ACICATENA",
-      "logo": "img/loghi-fipav/2156-LogoS2156.jpg",
-      "punti": 9,
-      "partite_giocate": 5,
-      "vittorie": 3,
+      "nome": "GIARDINI DEL VOLLEY",
+      "logo": "img/loghi-fipav/5313-LogoS5313.jpg",
+      "punti": 11,
+      "partite_giocate": 6,
+      "vittorie": 4,
       "sconfitte": 2
     },
     {
       "posizione": 6,
-      "nome": "GIARDINI DEL VOLLEY",
-      "logo": "img/loghi-fipav/5313-LogoS5313.jpg",
-      "punti": 8,
+      "nome": "GOLDEN VOLLEY ACICATENA",
+      "logo": "img/loghi-fipav/2156-LogoS2156.jpg",
+      "punti": 9,
       "partite_giocate": 5,
       "vittorie": 3,
       "sconfitte": 2
@@ -77,9 +77,9 @@
       "nome": "SSD UNIME",
       "logo": "img/loghi-fipav/5059-LogoS5059.png",
       "punti": 6,
-      "partite_giocate": 5,
+      "partite_giocate": 6,
       "vittorie": 2,
-      "sconfitte": 3
+      "sconfitte": 4
     },
     {
       "posizione": 10,
@@ -109,7 +109,7 @@
       "sconfitte": 6
     }
   ],
-  "verificataIl": 1795938992,
+  "verificataIl": 1795976155,
   "fonte": "https://sicilia.portalefipav.net/classifica.aspx?CId=93277",
   "stagione": "2026/27",
   "girone": "B"
