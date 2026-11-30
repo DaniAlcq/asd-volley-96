@@ -4,7 +4,7 @@
   "categoria": "maschile",
   "cid": 93417,
   "fonte": "https://sicilia.portalefipav.net/risultati-classifiche.aspx?ComitatoId=37&StId=2417&DataDa=&StatoGara=&CId=93417&SId=2225&PId=7306&btFiltro=CERCA",
-  "verificataIl": 1795976157,
+  "verificataIl": 1795999491,
   "dati": [
     {
       "gara": 1002,
@@ -92,8 +92,12 @@
       "avversario": "ACQUA SABRINELLA ALTAVILLA MILICIA",
       "logo": "img/loghi-fipav/2314-LogoS2314.jpg",
       "luogo": "C",
-      "risultato": "-",
-      "parziali": []
+      "risultato": "3-0",
+      "parziali": [
+        "25-15",
+        "25-19",
+        "25-20"
+      ]
     },
     {
       "gara": 1036,

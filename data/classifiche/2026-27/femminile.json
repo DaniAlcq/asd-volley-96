@@ -2,20 +2,20 @@
   "dati": [
     {
       "posizione": 1,
-      "nome": "FI.MA. FORMAZIONE MILAZZO",
-      "logo": "img/loghi-fipav/2225-LogoS2225.jpg",
-      "punti": 17,
+      "nome": "PIU' FORMAZIONE BARCELLONA",
+      "logo": "img/loghi-fipav/4020-LogoS4020.jpg",
+      "punti": 18,
       "partite_giocate": 6,
       "vittorie": 6,
       "sconfitte": 0
     },
     {
       "posizione": 2,
-      "nome": "PIU' FORMAZIONE BARCELLONA",
-      "logo": "img/loghi-fipav/4020-LogoS4020.jpg",
-      "punti": 15,
-      "partite_giocate": 5,
-      "vittorie": 5,
+      "nome": "FI.MA. FORMAZIONE MILAZZO",
+      "logo": "img/loghi-fipav/2225-LogoS2225.jpg",
+      "punti": 17,
+      "partite_giocate": 6,
+      "vittorie": 6,
       "sconfitte": 0
     },
     {
@@ -50,9 +50,9 @@
       "nome": "GOLDEN VOLLEY ACICATENA",
       "logo": "img/loghi-fipav/2156-LogoS2156.jpg",
       "punti": 9,
-      "partite_giocate": 5,
+      "partite_giocate": 6,
       "vittorie": 3,
-      "sconfitte": 2
+      "sconfitte": 3
     },
     {
       "posizione": 7,
@@ -109,7 +109,7 @@
       "sconfitte": 6
     }
   ],
-  "verificataIl": 1795976155,
+  "verificataIl": 1795999489,
   "fonte": "https://sicilia.portalefipav.net/classifica.aspx?CId=93277",
   "stagione": "2026/27",
   "girone": "B"
