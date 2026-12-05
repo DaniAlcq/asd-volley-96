@@ -4,9 +4,9 @@
       "posizione": 1,
       "nome": "PIU' FORMAZIONE BARCELLONA",
       "logo": "img/loghi-fipav/4020-LogoS4020.jpg",
-      "punti": 18,
-      "partite_giocate": 6,
-      "vittorie": 6,
+      "punti": 21,
+      "partite_giocate": 7,
+      "vittorie": 7,
       "sconfitte": 0
     },
     {
@@ -86,9 +86,9 @@
       "nome": "PANER LIBERAMENTE ACI CATENA",
       "logo": "img/loghi-fipav/2088-LogoS2088.jpg",
       "punti": 4,
-      "partite_giocate": 6,
+      "partite_giocate": 7,
       "vittorie": 1,
-      "sconfitte": 5
+      "sconfitte": 6
     },
     {
       "posizione": 11,
@@ -109,7 +109,7 @@
       "sconfitte": 6
     }
   ],
-  "verificataIl": 1796459066,
+  "verificataIl": 1796495047,
   "fonte": "https://sicilia.portalefipav.net/classifica.aspx?CId=93277",
   "stagione": "2026/27",
   "girone": "B"

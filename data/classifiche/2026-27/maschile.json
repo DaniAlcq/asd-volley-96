@@ -2,6 +2,15 @@
   "dati": [
     {
       "posizione": 1,
+      "nome": "VOLLEY CLUB RIBERA",
+      "logo": "img/loghi-fipav/3313-LogoS3313.jpg",
+      "punti": 18,
+      "partite_giocate": 7,
+      "vittorie": 6,
+      "sconfitte": 1
+    },
+    {
+      "posizione": 2,
       "nome": "PERSEC VOLLEY 96",
       "logo": "img/loghi-fipav/2225-LogoS2225.jpg",
       "punti": 17,
@@ -10,7 +19,7 @@
       "sconfitte": 0
     },
     {
-      "posizione": 2,
+      "posizione": 3,
       "nome": "TEAM AMBIENTE e SICUREZZA MESSINA",
       "logo": "img/loghi-fipav/3827-LogoS3827.png",
       "punti": 15,
@@ -19,18 +28,9 @@
       "sconfitte": 1
     },
     {
-      "posizione": 3,
+      "posizione": 4,
       "nome": "BUILD UP - VOLO PALERMO",
       "logo": "img/loghi-fipav/2287-LogoS2287.png",
-      "punti": 15,
-      "partite_giocate": 6,
-      "vittorie": 5,
-      "sconfitte": 1
-    },
-    {
-      "posizione": 4,
-      "nome": "VOLLEY CLUB RIBERA",
-      "logo": "img/loghi-fipav/3313-LogoS3313.jpg",
       "punti": 15,
       "partite_giocate": 6,
       "vittorie": 5,
@@ -95,9 +95,9 @@
       "nome": "ESSEPIAUTO A29",
       "logo": "img/loghi-fipav/2391-LogoS2391.jpeg",
       "punti": 3,
-      "partite_giocate": 6,
+      "partite_giocate": 7,
       "vittorie": 1,
-      "sconfitte": 5
+      "sconfitte": 6
     },
     {
       "posizione": 12,
@@ -109,7 +109,7 @@
       "sconfitte": 5
     }
   ],
-  "verificataIl": 1796459066,
+  "verificataIl": 1796495047,
   "fonte": "https://sicilia.portalefipav.net/classifica.aspx?CId=93417",
   "stagione": "2026/27",
   "girone": "A"
