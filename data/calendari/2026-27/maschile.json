@@ -4,7 +4,7 @@
   "categoria": "maschile",
   "cid": 93417,
   "fonte": "https://sicilia.portalefipav.net/risultati-classifiche.aspx?ComitatoId=37&StId=2417&DataDa=&StatoGara=&CId=93417&SId=2225&PId=7306&btFiltro=CERCA",
-  "verificataIl": 1796495048,
+  "verificataIl": 1796517173,
   "dati": [
     {
       "gara": 1002,
@@ -107,8 +107,12 @@
       "avversario": "A.S.D. POL. LIBERTAS PARTANNA",
       "logo": "img/loghi-fipav/2394-LogoS2394.png",
       "luogo": "C",
-      "risultato": "-",
-      "parziali": []
+      "risultato": "3-0",
+      "parziali": [
+        "25-17",
+        "25-17",
+        "27-25"
+      ]
     },
     {
       "gara": 1043,

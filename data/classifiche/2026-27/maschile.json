@@ -2,6 +2,15 @@
   "dati": [
     {
       "posizione": 1,
+      "nome": "PERSEC VOLLEY 96",
+      "logo": "img/loghi-fipav/2225-LogoS2225.jpg",
+      "punti": 20,
+      "partite_giocate": 7,
+      "vittorie": 7,
+      "sconfitte": 0
+    },
+    {
+      "posizione": 2,
       "nome": "VOLLEY CLUB RIBERA",
       "logo": "img/loghi-fipav/3313-LogoS3313.jpg",
       "punti": 18,
@@ -10,21 +19,12 @@
       "sconfitte": 1
     },
     {
-      "posizione": 2,
-      "nome": "PERSEC VOLLEY 96",
-      "logo": "img/loghi-fipav/2225-LogoS2225.jpg",
-      "punti": 17,
-      "partite_giocate": 6,
-      "vittorie": 6,
-      "sconfitte": 0
-    },
-    {
       "posizione": 3,
       "nome": "TEAM AMBIENTE e SICUREZZA MESSINA",
       "logo": "img/loghi-fipav/3827-LogoS3827.png",
-      "punti": 15,
-      "partite_giocate": 6,
-      "vittorie": 5,
+      "punti": 17,
+      "partite_giocate": 7,
+      "vittorie": 6,
       "sconfitte": 1
     },
     {
@@ -32,39 +32,48 @@
       "nome": "BUILD UP - VOLO PALERMO",
       "logo": "img/loghi-fipav/2287-LogoS2287.png",
       "punti": 15,
-      "partite_giocate": 6,
+      "partite_giocate": 7,
       "vittorie": 5,
-      "sconfitte": 1
+      "sconfitte": 2
     },
     {
       "posizione": 5,
       "nome": "ASD SGM SPADAFORA",
       "logo": "img/loghi-fipav/5476-LogoS5476.jpg",
-      "punti": 12,
-      "partite_giocate": 6,
-      "vittorie": 4,
+      "punti": 15,
+      "partite_giocate": 7,
+      "vittorie": 5,
       "sconfitte": 2
     },
     {
       "posizione": 6,
       "nome": "PLAY VOLLEY BARCELLONA",
       "logo": "img/loghi-fipav/4020-LogoS4020.jpg",
-      "punti": 9,
-      "partite_giocate": 6,
+      "punti": 10,
+      "partite_giocate": 7,
       "vittorie": 3,
-      "sconfitte": 3
-    },
-    {
-      "posizione": 7,
-      "nome": "GS PALLAVOLO TERRASINI",
-      "logo": "img/loghi-fipav/2262-LogoS2262.jpg",
-      "punti": 6,
-      "partite_giocate": 6,
-      "vittorie": 2,
       "sconfitte": 4
     },
     {
+      "posizione": 7,
+      "nome": "ACQUA SABRINELLA ALTAVILLA MILICIA",
+      "logo": "img/loghi-fipav/2314-LogoS2314.jpg",
+      "punti": 7,
+      "partite_giocate": 7,
+      "vittorie": 2,
+      "sconfitte": 5
+    },
+    {
       "posizione": 8,
+      "nome": "GS PALLAVOLO TERRASINI",
+      "logo": "img/loghi-fipav/2262-LogoS2262.jpg",
+      "punti": 6,
+      "partite_giocate": 7,
+      "vittorie": 2,
+      "sconfitte": 5
+    },
+    {
+      "posizione": 9,
       "nome": "GRUPPO CORRADINO VOLLEY PRIMULA",
       "logo": "img/loghi-fipav/2270-LogoS2270.jpg",
       "punti": 6,
@@ -73,18 +82,9 @@
       "sconfitte": 4
     },
     {
-      "posizione": 9,
+      "posizione": 10,
       "nome": "CANTIERI ELEWATT & ARREDI ROMANO",
       "logo": "img/loghi-fipav/2396-LogoS2396.jpg",
-      "punti": 4,
-      "partite_giocate": 6,
-      "vittorie": 1,
-      "sconfitte": 5
-    },
-    {
-      "posizione": 10,
-      "nome": "ACQUA SABRINELLA ALTAVILLA MILICIA",
-      "logo": "img/loghi-fipav/2314-LogoS2314.jpg",
       "punti": 4,
       "partite_giocate": 6,
       "vittorie": 1,
@@ -104,12 +104,12 @@
       "nome": "A.S.D. POL. LIBERTAS PARTANNA",
       "logo": "img/loghi-fipav/2394-LogoS2394.png",
       "punti": 2,
-      "partite_giocate": 6,
+      "partite_giocate": 7,
       "vittorie": 1,
-      "sconfitte": 5
+      "sconfitte": 6
     }
   ],
-  "verificataIl": 1796495047,
+  "verificataIl": 1796517171,
   "fonte": "https://sicilia.portalefipav.net/classifica.aspx?CId=93417",
   "stagione": "2026/27",
   "girone": "A"
