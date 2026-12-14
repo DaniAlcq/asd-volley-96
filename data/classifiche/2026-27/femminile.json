@@ -85,9 +85,9 @@
       "posizione": 10,
       "nome": "PANER LIBERAMENTE ACI CATENA",
       "logo": "img/loghi-fipav/2088-LogoS2088.jpg",
-      "punti": 4,
-      "partite_giocate": 7,
-      "vittorie": 1,
+      "punti": 7,
+      "partite_giocate": 8,
+      "vittorie": 2,
       "sconfitte": 6
     },
     {
@@ -104,12 +104,12 @@
       "nome": "G2ENNE CDO VOLLEY",
       "logo": "img/loghi-fipav/5210-LogoS5210.jpg",
       "punti": 0,
-      "partite_giocate": 7,
+      "partite_giocate": 8,
       "vittorie": 0,
-      "sconfitte": 7
+      "sconfitte": 8
     }
   ],
-  "verificataIl": 1797153397,
+  "verificataIl": 1797211180,
   "fonte": "https://sicilia.portalefipav.net/classifica.aspx?CId=93277",
   "stagione": "2026/27",
   "girone": "B"

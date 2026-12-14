@@ -4,36 +4,36 @@
       "posizione": 1,
       "nome": "PERSEC VOLLEY 96",
       "logo": "img/loghi-fipav/2225-LogoS2225.jpg",
-      "punti": 20,
-      "partite_giocate": 7,
-      "vittorie": 7,
+      "punti": 23,
+      "partite_giocate": 8,
+      "vittorie": 8,
       "sconfitte": 0
     },
     {
       "posizione": 2,
       "nome": "VOLLEY CLUB RIBERA",
       "logo": "img/loghi-fipav/3313-LogoS3313.jpg",
-      "punti": 18,
-      "partite_giocate": 7,
-      "vittorie": 6,
+      "punti": 21,
+      "partite_giocate": 8,
+      "vittorie": 7,
       "sconfitte": 1
     },
     {
       "posizione": 3,
-      "nome": "TEAM AMBIENTE e SICUREZZA MESSINA",
-      "logo": "img/loghi-fipav/3827-LogoS3827.png",
-      "punti": 17,
-      "partite_giocate": 7,
+      "nome": "BUILD UP - VOLO PALERMO",
+      "logo": "img/loghi-fipav/2287-LogoS2287.png",
+      "punti": 18,
+      "partite_giocate": 8,
       "vittorie": 6,
-      "sconfitte": 1
+      "sconfitte": 2
     },
     {
       "posizione": 4,
-      "nome": "BUILD UP - VOLO PALERMO",
-      "logo": "img/loghi-fipav/2287-LogoS2287.png",
-      "punti": 15,
-      "partite_giocate": 7,
-      "vittorie": 5,
+      "nome": "TEAM AMBIENTE e SICUREZZA MESSINA",
+      "logo": "img/loghi-fipav/3827-LogoS3827.png",
+      "punti": 17,
+      "partite_giocate": 8,
+      "vittorie": 6,
       "sconfitte": 2
     },
     {
@@ -49,9 +49,9 @@
       "posizione": 6,
       "nome": "PLAY VOLLEY BARCELLONA",
       "logo": "img/loghi-fipav/4020-LogoS4020.jpg",
-      "punti": 10,
-      "partite_giocate": 7,
-      "vittorie": 3,
+      "punti": 13,
+      "partite_giocate": 8,
+      "vittorie": 4,
       "sconfitte": 4
     },
     {
@@ -68,9 +68,9 @@
       "nome": "GRUPPO CORRADINO VOLLEY PRIMULA",
       "logo": "img/loghi-fipav/2270-LogoS2270.jpg",
       "punti": 9,
-      "partite_giocate": 7,
+      "partite_giocate": 8,
       "vittorie": 3,
-      "sconfitte": 4
+      "sconfitte": 5
     },
     {
       "posizione": 9,
@@ -95,21 +95,21 @@
       "nome": "CANTIERI ELEWATT & ARREDI ROMANO",
       "logo": "img/loghi-fipav/2396-LogoS2396.jpg",
       "punti": 4,
-      "partite_giocate": 7,
+      "partite_giocate": 8,
       "vittorie": 1,
-      "sconfitte": 6
+      "sconfitte": 7
     },
     {
       "posizione": 12,
       "nome": "ESSEPIAUTO A29",
       "logo": "img/loghi-fipav/2391-LogoS2391.jpeg",
       "punti": 3,
-      "partite_giocate": 7,
+      "partite_giocate": 8,
       "vittorie": 1,
-      "sconfitte": 6
+      "sconfitte": 7
     }
   ],
-  "verificataIl": 1797153398,
+  "verificataIl": 1797211180,
   "fonte": "https://sicilia.portalefipav.net/classifica.aspx?CId=93417",
   "stagione": "2026/27",
   "girone": "A"

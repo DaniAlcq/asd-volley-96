@@ -4,7 +4,7 @@
   "categoria": "maschile",
   "cid": 93417,
   "fonte": "https://sicilia.portalefipav.net/risultati-classifiche.aspx?ComitatoId=37&StId=2417&DataDa=&StatoGara=&CId=93417&SId=2225&PId=7306&btFiltro=CERCA",
-  "verificataIl": 1797153399,
+  "verificataIl": 1797211182,
   "dati": [
     {
       "gara": 1002,
@@ -122,8 +122,12 @@
       "avversario": "CANTIERI ELEWATT & ARREDI ROMANO",
       "logo": "img/loghi-fipav/2396-LogoS2396.jpg",
       "luogo": "T",
-      "risultato": "-",
-      "parziali": []
+      "risultato": "3-0",
+      "parziali": [
+        "19-25",
+        "22-25",
+        "13-25"
+      ]
     },
     {
       "gara": 1053,
