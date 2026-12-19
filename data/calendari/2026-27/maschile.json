@@ -4,7 +4,7 @@
   "categoria": "maschile",
   "cid": 93417,
   "fonte": "https://sicilia.portalefipav.net/risultati-classifiche.aspx?ComitatoId=37&StId=2417&DataDa=&StatoGara=&CId=93417&SId=2225&PId=7306&btFiltro=CERCA",
-  "verificataIl": 1797700576,
+  "verificataIl": 1797716391,
   "dati": [
     {
       "gara": 1002,
@@ -137,8 +137,12 @@
       "avversario": "PLAY VOLLEY BARCELLONA",
       "logo": "img/loghi-fipav/4020-LogoS4020.jpg",
       "luogo": "C",
-      "risultato": "-",
-      "parziali": []
+      "risultato": "3-0",
+      "parziali": [
+        "25-22",
+        "25-19",
+        "25-15"
+      ]
     },
     {
       "gara": 1055,

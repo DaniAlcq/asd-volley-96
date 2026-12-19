@@ -4,7 +4,7 @@
   "categoria": "femminile",
   "cid": 93277,
   "fonte": "https://sicilia.portalefipav.net/risultati-classifiche.aspx?ComitatoId=37&StId=2417&DataDa=&StatoGara=&CId=93277&SId=2225&PId=7306&btFiltro=CERCA",
-  "verificataIl": 1797700576,
+  "verificataIl": 1797716391,
   "dati": [
     {
       "gara": 2136,
@@ -136,8 +136,12 @@
       "avversario": "SSD UNIME",
       "logo": "img/loghi-fipav/5059-LogoS5059.png",
       "luogo": "C",
-      "risultato": "-",
-      "parziali": []
+      "risultato": "3-0",
+      "parziali": [
+        "25-9",
+        "25-13",
+        "25-14"
+      ]
     },
     {
       "gara": 2186,
